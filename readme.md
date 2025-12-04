@@ -1,0 +1,1 @@
+koda daha bir şey yazmadımki neye bakıyon yaptığım bir şey yok neyse NAMAZINI KIL (müslümansan)

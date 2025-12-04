@@ -1,1 +1,1 @@
-koda daha bir şey yazmadımki neye bakıyon yaptığım bir şey yok neyse NAMAZINI KIL (müslümansan)
+koda daha bir şey yazmadımki neye bakıyon yaptığım bir şey yok neyse NAMAZINI KIL (müslümansan) ALLAH'A EMANET
